@@ -1,0 +1,17 @@
+{
+  "name": "SONORA — Premium Music Player",
+  "short_name": "SONORA",
+  "description": "Premium music player with real audio playback, visualizers, equalizer and playlists.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090F",
+  "theme_color": "#09090F",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
